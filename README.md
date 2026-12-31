@@ -1,4 +1,4 @@
-# Bonjour, je suis Abir Gharbi 
+# Bonjour, je suis Abir Gharbi 👋
 
 ### Étudiante en développement informatique | Développeuse Full-Stack Junior
 
@@ -6,7 +6,7 @@ Bienvenue sur mon profil GitHub !
 
 Je suis étudiante en développement des systèmes informatique à l'ISET Radès, passionnée par le développement Web et Mobile, l'Intelligence Artificielle et les nouvelles technologies.
 
-###  À propos de moi
+### 👩‍💻 À propos de moi
 
 -  Étudiante en développement informatique à l'ISET Radès.
 -  Intéressée par le développement Web, Mobile et l'Intelligence Artificielle.
@@ -15,7 +15,7 @@ Je suis étudiante en développement des systèmes informatique à l'ISET Radès
 -  Intéressée par les bases de données et les systèmes distribués.
 -  Motivée à concevoir des applications innovantes intégrant des technologies intelligentes.
 
-###  Technologies et outils
+### 🛠️ Technologies et outils
 
 **Langages de programmation**
 - JavaScript
@@ -47,7 +47,7 @@ Je suis étudiante en développement des systèmes informatique à l'ISET Radès
 - Power BI
 - VS Code
 
-###  Mes projets
+### 🚀 Mes projets
 
 **1. Big Data – Cluster MongoDB Sharded**
 - Mise en place d'une architecture de base de données distribuée.
@@ -64,7 +64,7 @@ Je suis étudiante en développement des systèmes informatique à l'ISET Radès
 **4. Développement Web**
 - Création d'applications web avec Next.js / Angular.
 
-###  Actuellement en apprentissage
+### 📚 Actuellement en apprentissage
 
 - Développement Full-Stack.
 - Intelligence Artificielle et Machine Learning.
@@ -72,7 +72,7 @@ Je suis étudiante en développement des systèmes informatique à l'ISET Radès
 - Développement Web avec Next.js.
 - Architecture et gestion des bases de données.
 
-###  Me contacter
+### 📫 Me contacter
 
 - Email : abirgharbi984@gmail.com
 - GitHub : @abirgharbi984 (https://github.com/abirgharbi984)
